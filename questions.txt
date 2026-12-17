@@ -1,0 +1,198 @@
+# Science|Easy
+Planet terdekat dengan Matahari?|Merkurius|Venus|Mars|Bumi
+Organ untuk memompa darah?|Jantung|Paru-paru|Ginjal|Lambung
+Gas yang dibutuhkan manusia untuk bernapas?|Oksigen|Helium|Nitrogen murni|Hidrogen
+Perubahan air menjadi es disebut?|Membeku|Menguap|Mencair|Menyublim
+Bagian tumbuhan yang umumnya menyerap air?|Akar|Bunga|Buah|Daun
+Satelit alami Bumi?|Bulan|Mars|Matahari|Venus
+Hewan pemakan tumbuhan disebut?|Herbivora|Karnivora|Omnivora|Insektivora
+Sumber energi utama bagi Bumi?|Matahari|Bulan|Awan|Batu
+Alat pengukur suhu?|Termometer|Barometer|Kompas|Penggaris
+Zat yang memiliki rumus H2O?|Air|Garam|Oksigen|Karbon dioksida
+# Science|Medium
+Organel tempat fotosintesis berlangsung?|Kloroplas|Ribosom|Nukleus|Lisosom
+Satuan gaya dalam SI?|Newton|Joule|Watt|Pascal
+Gas utama penyusun atmosfer Bumi?|Nitrogen|Oksigen|Argon|Karbon dioksida
+Perpindahan panas tanpa medium disebut?|Radiasi|Konduksi|Konveksi|Difusi
+pH larutan netral pada 25 °C?|7|0|14|3
+Pembuluh darah yang membawa darah keluar dari jantung?|Arteri|Vena|Kapiler|Limfa
+Lapisan atmosfer tempat cuaca umumnya berlangsung?|Troposfer|Stratosfer|Mesosfer|Termosfer
+Proses penguapan air dari daun?|Transpirasi|Respirasi|Infiltrasi|Presipitasi
+Satuan energi dalam SI?|Joule|Ampere|Kelvin|Hertz
+Unsur dengan simbol Fe?|Besi|Fluor|Fosfor|Emas
+# Science|Hard
+Pada hukum Ohm, V = I × ...?|R|P|Q|t
+Organel penghasil sebagian besar ATP pada sel eukariotik?|Mitokondria|Golgi|Lisosom|Nukleolus
+Jumlah kromosom pada sel somatik manusia normal?|46|23|44|48
+Partikel bermuatan negatif pada atom?|Elektron|Proton|Neutron|Positron
+Besaran yang kekal pada sistem terisolasi dalam tumbukan?|Momentum total|Energi kinetik selalu|Kecepatan tiap benda|Percepatan tiap benda
+Bilangan Avogadro mendekati nilai berapa?|6,022 × 10²³|3,00 × 10⁸|9,81|1,60 × 10⁻¹⁹
+Enzim yang memulai pencernaan pati di mulut?|Amilase|Pepsin|Lipase|Tripsin
+Jenis ikatan pada molekul O2?|Kovalen nonpolar|Ionik|Logam|Hidrogen
+Bintang menghasilkan energi terutama melalui proses apa?|Fusi nuklir|Pembakaran kimia|Kondensasi|Fotosintesis
+Peristiwa perubahan frekuensi karena gerak relatif sumber dan pengamat?|Efek Doppler|Efek rumah kaca|Difraksi saja|Efek Tyndall
+# General Knowledge|Easy
+Berapa hari dalam satu minggu?|7|5|6|8
+Benua tempat Indonesia berada?|Asia|Eropa|Afrika|Amerika Selatan
+Mata uang Indonesia?|Rupiah|Ringgit|Baht|Peso
+Samudra terluas di dunia?|Pasifik|Atlantik|Hindia|Arktik
+Warna bendera Indonesia?|Merah putih|Biru putih|Merah kuning|Hijau putih
+Berapa bulan dalam satu tahun?|12|10|11|13
+Bahasa resmi nasional Indonesia?|Bahasa Indonesia|Bahasa Jawa|Bahasa Sunda|Bahasa Inggris
+Arah matahari terbit secara umum?|Timur|Barat|Utara|Selatan
+Hewan khas Pulau Komodo?|Komodo|Panda|Koala|Penguin
+Alat untuk menentukan arah mata angin?|Kompas|Kalkulator|Termometer|Mikroskop
+# General Knowledge|Medium
+Ibu kota Jepang?|Tokyo|Kyoto|Osaka|Nagoya
+Benua terluas di dunia?|Asia|Afrika|Eropa|Australia
+Negara yang berbentuk seperti sepatu bot pada peta?|Italia|Portugal|Norwegia|Polandia
+Selat yang memisahkan Jawa dan Sumatra?|Sunda|Malaka|Bali|Makassar
+Gunung tertinggi di dunia dari permukaan laut?|Everest|Kilimanjaro|Fuji|Elbrus
+Organisasi PBB yang berfokus pada kesehatan?|WHO|UNESCO|UNICEF|FAO
+Garis khatulistiwa berada pada lintang?|0°|90°|180°|45°
+Bendera dengan daun maple adalah milik negara?|Kanada|Australia|Austria|Denmark
+Danau Toba berada di provinsi?|Sumatra Utara|Sumatra Barat|Riau|Aceh
+Mata uang resmi Jepang?|Yen|Won|Yuan|Baht
+# General Knowledge|Hard
+Negara yang sepenuhnya dikelilingi Afrika Selatan?|Lesotho|Botswana|Namibia|Zimbabwe
+Selat yang menghubungkan Laut Tengah dan Samudra Atlantik?|Gibraltar|Bosporus|Bering|Hormuz
+Ibu kota Mongolia?|Ulaanbaatar|Astana|Bishkek|Tashkent
+Garis tanggal internasional kira-kira mengikuti bujur?|180°|0°|90° BT|45° BB
+Negara dengan ibu kota Ljubljana?|Slovenia|Slovakia|Kroasia|Serbia
+Danau terdalam di dunia?|Baikal|Superior|Victoria|Toba
+Markas besar PBB terletak di kota?|New York|Jenewa|Paris|Roma
+Bahasa resmi utama Brasil?|Portugis|Spanyol|Prancis|Italia
+Gurun panas terluas di dunia?|Sahara|Gobi|Kalahari|Atacama
+Pegunungan yang membentang di sisi barat Amerika Selatan?|Andes|Alpen|Ural|Atlas
+# History|Easy
+Tahun Proklamasi Kemerdekaan Indonesia?|1945|1928|1908|1950
+Presiden pertama Indonesia?|Soekarno|Soeharto|B.J. Habibie|Mohammad Hatta
+Hari Sumpah Pemuda diperingati tanggal?|28 Oktober|17 Agustus|20 Mei|10 November
+Candi Borobudur berada di provinsi?|Jawa Tengah|Jawa Barat|Bali|Jawa Timur
+Tokoh yang surat-suratnya dihimpun dalam Habis Gelap Terbitlah Terang?|R.A. Kartini|Cut Nyak Meutia|Dewi Sartika|Fatmawati
+Hari Pahlawan Indonesia diperingati tanggal?|10 November|21 April|1 Juni|2 Mei
+Bangunan piramida Giza berada di negara?|Mesir|Yunani|Italia|India
+Tokoh yang menjahit bendera pusaka Merah Putih?|Fatmawati|R.A. Kartini|S.K. Trimurti|Dewi Sartika
+Wakil presiden pertama Indonesia?|Mohammad Hatta|Sutan Sjahrir|Soedirman|Ki Hajar Dewantara
+Hari Pendidikan Nasional Indonesia?|2 Mei|20 Mei|1 Juni|28 Oktober
+# History|Medium
+Kerajaan maritim yang berpusat di sekitar Palembang?|Sriwijaya|Mataram Kuno|Tarumanagara|Singasari
+Organisasi Budi Utomo berdiri pada tahun?|1908|1928|1945|1918
+Konferensi Asia Afrika 1955 berlangsung di kota?|Bandung|Jakarta|Surabaya|Medan
+Siapa yang menuliskan konsep proklamasi dengan tulisan tangan?|Soekarno|Sayuti Melik|Ahmad Soebardjo|Soekarni
+Kerajaan yang mencapai kejayaan pada masa Hayam Wuruk?|Majapahit|Kutai|Demak|Sriwijaya
+Tembok Berlin runtuh pada tahun?|1989|1945|1961|1999
+Revolusi Industri pertama bermula di negara?|Britania Raya|Jepang|Italia|Rusia
+ASEAN didirikan pada tahun?|1967|1945|1975|1989
+Siapa tokoh yang dikenal sebagai Bapak Pendidikan Nasional?|Ki Hajar Dewantara|Mohammad Yamin|Soepomo|Agus Salim
+Kongres Pemuda II berlangsung pada tahun?|1928|1908|1945|1938
+# History|Hard
+Prasasti Yupa berkaitan dengan kerajaan?|Kutai|Tarumanagara|Kediri|Demak
+Kitab Negarakertagama ditulis oleh?|Mpu Prapanca|Mpu Tantular|Mpu Sedah|Mpu Panuluh
+Perjanjian yang mengakhiri Perang Dunia I dengan Jerman pada 1919?|Versailles|Westphalia|Utrecht|Tordesillas
+Magna Carta disepakati di Inggris pada tahun?|1215|1492|1066|1688
+Konferensi Meja Bundar tahun 1949 berlangsung di kota?|Den Haag|Amsterdam|Brussel|London
+Penjelajah yang mencapai India lewat Tanjung Harapan pada 1498?|Vasco da Gama|Marco Polo|James Cook|Amerigo Vespucci
+Semboyan Bhinneka Tunggal Ika berasal dari kitab?|Sutasoma|Arjunawiwaha|Pararaton|Negarakertagama
+Dinasti yang membangun kompleks Taj Mahal?|Mughal|Gupta|Maurya|Tang
+Perjanjian yang membagi wilayah eksplorasi Spanyol dan Portugal pada 1494?|Tordesillas|Versailles|Westphalia|Utrecht
+Pendiri kerajaan Majapahit?|Raden Wijaya|Hayam Wuruk|Ken Arok|Airlangga
+# Sports|Easy
+Jumlah pemain sepak bola satu tim di lapangan pada awal laga?|11|5|6|9
+Alat untuk memukul kok dalam bulu tangkis?|Raket|Tongkat|Bet|Sarung tangan
+Olahraga yang menggunakan ring dan bola?|Bola basket|Tenis|Voli|Renang
+Jumlah cincin pada lambang Olimpiade?|5|3|4|6
+Olahraga yang dilakukan di kolam renang?|Renang|Sepak bola|Tenis|Bulu tangkis
+Olahraga menggunakan papan dan roda kecil?|Skateboard|Lari|Voli|Tenis meja
+Bola voli dimainkan dengan melewati apa?|Net|Ring|Gawang|Tiang finis
+Dalam sepak bola, pemain penjaga gawang disebut?|Kiper|Striker|Wasit|Pelatih
+Olahraga yang menggunakan bet kecil dan meja?|Tenis meja|Bulu tangkis|Golf|Bola basket
+Berapa poin lemparan bebas yang masuk pada basket?|1|2|3|4
+# Sports|Medium
+Berapa pemain voli satu tim di lapangan?|6|5|7|11
+Durasi normal pertandingan sepak bola dewasa tanpa tambahan waktu?|90 menit|60 menit|80 menit|120 menit
+Berapa poin normal untuk memenangkan satu gim bulu tangkis?|21|15|25|30
+Jarak resmi lomba maraton?|42,195 km|21 km|40 km|50 km
+Istilah skor nol dalam tenis?|Love|Ace|Deuce|Set
+Negara penyelenggara Olimpiade modern pertama pada 1896?|Yunani|Prancis|Italia|Jerman
+Berapa pemain basket satu tim di lapangan?|5|6|7|11
+Piala Thomas adalah kejuaraan beregu untuk?|Bulu tangkis putra|Bulu tangkis putri|Tenis putra|Voli putra
+Gaya renang yang dilakukan dengan posisi telentang?|Gaya punggung|Gaya dada|Gaya kupu-kupu|Gaya bebas
+Olahraga yang memiliki istilah birdie dan eagle?|Golf|Tenis|Basket|Voli
+# Sports|Hard
+Berapa nomor dalam dasalomba atletik (decathlon)?|10|7|8|12
+Dalam tenis meja, satu gim normal dimenangkan dengan mencapai?|11 poin|15 poin|21 poin|25 poin
+Panjang kolam renang lintasan panjang standar Olimpiade?|50 m|25 m|100 m|75 m
+Kejuaraan bulu tangkis beregu campuran dunia disebut?|Piala Sudirman|Piala Thomas|Piala Uber|Piala Davis
+Dalam voli, posisi pemain bertahan khusus disebut?|Libero|Setter|Spiker|Server
+Jarak lari satu putaran lintasan atletik standar luar ruang?|400 m|200 m|500 m|800 m
+Istilah triathlon mencakup renang, bersepeda, dan apa?|Lari|Tenis|Lompat jauh|Dayung
+Dalam basket FIBA, lama satu kuarter?|10 menit|12 menit|15 menit|20 menit
+Turnamen tenis Grand Slam yang dimainkan di lapangan tanah liat?|Roland-Garros|Wimbledon|US Open|Australian Open
+Dalam sepak bola, berapa jarak titik penalti dari garis gawang?|11 m|9 m|15 m|20 m
+# Technology|Easy
+Perangkat untuk mengetik di komputer?|Keyboard|Monitor|Speaker|Printer
+Singkatan dari CPU?|Central Processing Unit|Computer Print Utility|Central Power User|Control Program Unit
+Alat untuk menampilkan gambar dari komputer?|Monitor|Mouse|Mikrofon|Scanner
+Perangkat untuk menggerakkan kursor?|Mouse|Printer|Speaker|Router
+Aplikasi untuk membuka halaman web disebut?|Browser|Kalkulator|Editor gambar|Pemutar musik
+Contoh sistem operasi komputer?|Windows|HTML|JPEG|USB
+Fungsi utama printer?|Mencetak dokumen|Menyimpan kata sandi|Merekam suara|Mengukur suhu
+Media penyimpanan portabel yang umum?|Flash drive|Monitor|Keyboard|Speaker
+Kepanjangan dari USB?|Universal Serial Bus|United System Base|Universal Screen Board|User Software Box
+File dengan ekstensi .jpg umumnya berupa?|Gambar|Audio|Spreadsheet|Program
+# Technology|Medium
+Bahasa markup untuk struktur halaman web?|HTML|CSS|SQL|Python
+CSS digunakan terutama untuk?|Mengatur tampilan halaman web|Menyimpan database|Mengompresi audio|Mengirim email
+Apa fungsi RAM?|Menyimpan data sementara yang sedang dipakai|Mencetak dokumen|Menyimpan data permanen saja|Menampilkan warna
+Protokol HTTP aman menggunakan skema?|HTTPS|FTP|SMTP|POP3
+Bilangan biner memakai digit?|0 dan 1|1 dan 2|0 sampai 9|A dan B
+SQL umumnya dipakai untuk?|Mengelola basis data relasional|Mengedit foto|Memutar audio|Menggambar vektor
+Perangkat yang meneruskan paket antarjaringan?|Router|Keyboard|Monitor|Scanner
+Apa fungsi utama autentikasi dua faktor?|Menambah lapisan verifikasi identitas|Memperbesar layar|Mempercepat CPU|Menghapus semua file
+Ekstensi file JavaScript umumnya?|.js|.css|.jpg|.mp3
+Apa kepanjangan URL?|Uniform Resource Locator|Universal Router Link|User Reference List|Uniform Register Location
+# Technology|Hard
+Struktur data yang memakai prinsip FIFO?|Queue|Stack|Tree|Set
+Kompleksitas waktu binary search pada array terurut?|O(log n)|O(n²)|O(n!)|O(2ⁿ)
+Dalam model OSI, IP bekerja pada lapisan?|Network|Physical|Session|Presentation
+Kode status HTTP untuk halaman tidak ditemukan?|404|200|301|503
+Nilai desimal dari biner 1010?|10|8|12|5
+Algoritma pengurutan yang membagi lalu menggabungkan bagian terurut?|Merge sort|Bubble sort|Linear search|Selection sort
+Git digunakan terutama untuk?|Kontrol versi|Rendering gambar|Membuat audio|Mengukur suhu CPU
+Tipe data yang mewakili benar atau salah?|Boolean|String|Float|Array
+Kepanjangan API?|Application Programming Interface|Automatic Program Input|Advanced Pixel Image|Application Print Index
+Prinsip stack dalam struktur data?|LIFO|FIFO|Round robin|Random saja
+# Art & Entertainment|Easy
+Alat musik yang umumnya memiliki tuts?|Piano|Gitar|Drum|Biola
+Seni melipat kertas dari Jepang?|Origami|Batik|Mosaik|Ukir
+Karya seni yang dibuat menggunakan cat pada kanvas?|Lukisan|Patung|Puisi|Film
+Orang yang mengarahkan pembuatan film disebut?|Sutradara|Penonton|Kamerawan saja|Penyanyi
+Alat musik tradisional dari bambu khas Jawa Barat?|Angklung|Sasando|Tifa|Kolintang
+Seni yang memakai gerak tubuh berirama?|Tari|Lukis|Pahat|Fotografi
+Warna campuran merah dan biru pada cat dasar umumnya?|Ungu|Hijau|Oranye|Kuning
+Orang yang menulis novel disebut?|Novelis|Koreografer|Dirigen|Aktor
+Seni menangkap gambar menggunakan kamera?|Fotografi|Origami|Keramik|Teater
+Alat musik yang dimainkan dengan cara digesek?|Biola|Piano|Drum|Seruling
+# Art & Entertainment|Medium
+Pelukis Mona Lisa?|Leonardo da Vinci|Vincent van Gogh|Pablo Picasso|Claude Monet
+Alat musik sasando berasal dari wilayah?|Nusa Tenggara Timur|Bali|Jawa Barat|Sumatra Barat
+Tempo allegro dalam musik berarti?|Cepat|Sangat lambat|Diam|Tanpa irama
+Seni membuat gambar dari potongan material kecil?|Mosaik|Origami|Kaligrafi|Fotografi
+Istilah untuk pengaturan gerak tari?|Koreografi|Tipografi|Sinematografi|Litografi
+Pelukis The Starry Night?|Vincent van Gogh|Claude Monet|Salvador Dalí|Raphael
+Wayang kulit tradisional biasanya dimainkan oleh?|Dalang|Dirigen|Novelis|Koreografer
+Istilah untuk cerita rekaan dalam sastra?|Fiksi|Biografi|Ensiklopedia|Kamus
+Alat musik yang berasal dari Pulau Rote?|Sasando|Angklung|Gamelan|Tifa
+Dalam film, rangkaian gambar untuk merencanakan adegan disebut?|Storyboard|Soundtrack|Subtitle|Credit title
+# Art & Entertainment|Hard
+Aliran seni yang berkaitan dengan Pablo Picasso dan Georges Braque?|Kubisme|Impresionisme|Surealisme|Romantisisme
+Komponis karya The Four Seasons?|Antonio Vivaldi|Mozart|Bach|Chopin
+Teknik melukis dengan cat air pada plester basah?|Fresco|Kolase|Encaustic|Pointilisme
+Seniman yang terkenal dengan lukisan bunga teratai Water Lilies?|Claude Monet|Edvard Munch|Paul Cézanne|Rembrandt
+Istilah musik untuk peningkatan volume secara bertahap?|Crescendo|Diminuendo|Staccato|Legato
+Seni cetak menggunakan permukaan batu atau pelat datar?|Litografi|Ukir kayu|Bordir|Origami
+Penulis drama Romeo and Juliet?|William Shakespeare|Charles Dickens|Jane Austen|Oscar Wilde
+Teknik seni rupa dengan kontras terang dan gelap yang kuat?|Chiaroscuro|Sfumato|Kolase|Montase
+Tari Saman berasal dari masyarakat di wilayah?|Aceh|Bali|Papua|Maluku
+Istilah film untuk musik atau suara yang berasal dari dunia cerita?|Diegetik|Non-diegetik|Montase|Close-up

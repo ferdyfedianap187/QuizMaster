@@ -1,0 +1,44 @@
+QUIZMASTER — TRIVIA ARCADE
+Project multimedia | Web browser | Construct 3 (JavaScript scripting)
+
+1. COBA GAME BROWSER
+Ekstrak ZIP. Buka index.html di Chrome/Edge/Firefox. Tidak memerlukan server, npm, akun, atau internet. Klik Ayo Main, isi nama, pilih kategori dan level. Audio baru berjalan setelah interaksi pengguna. Gunakan tombol audio untuk mematikan suara.
+
+2. BUAT PROJECT CONSTRUCT 3 (.c3p)
+Paket ini menyediakan script integrasi Construct 3, bukan file .c3p yang sudah jadi. Versi index.html adalah demo HTML/JS, bukan hasil export Construct. Antarmuka menggunakan DOM HTML/CSS dengan Construct runtime mengendalikan tick dan perpindahan layout. Sprite/Text/Button native serta event sheet visual tidak dibangun otomatis. Editor Construct belum bisa diuji di lingkungan pembuat paket.
+
+A. Buka https://editor.construct.net/ di Chrome atau Edge.
+B. New project > nama QuizMaster > viewport 1280 x 720, landscape. Pilih Script / JavaScript jika dialog menampilkan pilihan, atau buat project Event sheet lalu tambahkan script. Jangan pilih TypeScript.
+C. Klik nama project di Project Bar. Pada Properties, set Use worker = No (bukan Yes). Script membutuhkan DOM.
+D. Di Project Bar, ganti nama Layout 1 menjadi Menu. Klik kanan Layouts > Add layout, buat empat layout kosong: Category, Difficulty, Gameplay, Result. Set First layout ke Menu (jika tersedia). Nama harus persis seperti itu. Event sheet dapat dikosongkan; logika ada pada main.js. Jika hanya memakai satu layout, layar tetap berfungsi tetapi tidak ada perpindahan layout native.
+E. Pada Scripts, klik kanan > Import scripts lalu pilih main.js dari paket. Jika template sudah punya main.js, buka file itu dan ganti seluruh isinya dengan isi main.js dari paket; jangan buat dua script main. Jika folder Scripts tidak terlihat, klik kanan nama project > tambahkan script JavaScript sesuai tampilan editor. Pastikan script purpose = Main script melalui Properties atau menu yang tersedia. Jangan menempel kode pada event sheet.
+F. Klik Preview (ikon Play atau F5). Uji seluruh menu. Jika tampil kosong, cek console browser (F12), pastikan Use worker = No dan main.js berstatus Main script; cek project dimulai pada Menu. Jika browser memblokir audio, klik Ayo Main atau Audio ON.
+G. Menu > Project > Save as > Download a copy / Save as single file (nama dapat berbeda berdasarkan browser), simpan sebagai QuizMaster.c3p. Untuk hasil web, gunakan Project > Export > Web (HTML5), jika tersedia pada paket akun Anda. ZIP HTML hasil ekspor dapat diunggah ke hosting statis. Jangan mengubah ekstensi ZIP paket ini menjadi .c3p.
+
+3. LOGIKA GAME
+Menu -> Category (validasi nama + pilihan kategori) -> Difficulty -> Gameplay -> Result.
+Tiap kombinasi kategori dan level memiliki 10 soal, total 180. Urutan soal dan posisi jawaban diacak. Jawaban benar +100; salah atau waktu habis +0. Max 1000. Setelah feedback 1,6 detik, otomatis lanjut soal. Timer Easy 20 s, Medium 15 s, Hard 10 s. Timer dihitung dari performance.now dan diperbarui dengan runtime tick pada Construct. Waktu tetap dihitung saat tab ditinggal; setelah kembali, soal yang kadaluwarsa dinyatakan habis. Tidak ada leaderboard online, akun atau penyimpanan nama permanen.
+Reward: 0–5 benar Bronze Explorer; 6–7 Silver Challenger; 8–9 Gold Master; 10 Diamond QuizMaster. Hasil berisi nama, skor, benar/salah/waktu habis, kunci jawaban, Main Lagi, Selesai. Tombol keluar ronde meminta konfirmasi.
+
+4. FILE
+index.html: demo web mandiri (semua aset tertanam).
+main.js: script Construct 3 (bank soal, visual, audio dan logika tertanam).
+questions.json: bank soal referensi. Setiap baris berisi pertanyaan, jawaban benar, tiga pengecoh. Jika mengedit JSON, salin objek baru ke konstanta BANK dalam main.js dan index.html agar perubahan berlaku.
+questions.txt: bank soal dalam format teks. Baris header # kategori|level. Baris soal dipisah | dengan jawaban benar pada posisi pertama; posisi diacak di game.
+assets/: ikon SVG, latar SVG opsional, dan audio OGG original. File terpisah tersedia untuk pengembangan lanjutan; game sudah menyertakan aset UI dan audio sehingga tidak wajib mengimpornya. Latar pada game memakai CSS, background.svg adalah alternatif untuk layout native.
+
+5. ASET EKSTERNAL OPSIONAL (belum diunduh/diintegrasikan)
+Kenney UI Pack Sci-Fi: https://kenney.nl/assets/ui-pack-sci-fi
+Kenney Interface Sounds: https://kenney.nl/assets/interface-sounds
+Kenney Sci-fi Sounds: https://kenney.nl/assets/sci-fi-sounds
+Kenney Music Jingles: https://kenney.nl/assets/music-jingles
+OpenGameArt Chiptune Chops: https://opengameart.org/content/chiptune-chops
+Paket tersebut tersedia dengan lisensi CC0 pada halaman sumber; cek lisensi tiap aset sebelum digunakan. Aset SVG dan audio dalam ZIP dibuat khusus untuk QuizMaster, bukan salinan dari sumber di atas.
+
+6. REFERENSI CONSTRUCT
+https://www.construct.net/en/make-games/manuals/construct-3/scripting/using-scripting/script-files
+https://www.construct.net/en/make-games/manuals/construct-3/scripting/scripting-reference/iruntime
+https://www.construct.net/en/make-games/manuals/construct-3/scripting/using-scripting/coding-in-construct
+
+7. HASIL UJI
+Validasi bank: 6 kategori x 3 level x 10 soal; tiap soal memiliki 4 opsi berbeda. Sintaks main.js diperiksa Node.js. Versi HTML diuji dalam Chromium headless dengan HTML dimuat langsung dan jam dipercepat untuk menguji timer. Alur menu, validasi input, 10 jawaban benar, skor 1000, reward Diamond, main ulang, waktu habis Hard, jawaban salah, keluar ronde, kembali ke menu, dan tidak ada overflow horizontal pada viewport ponsel berhasil. Tidak ditemukan exception JS dalam skenario tersebut. Editor Construct 3, export Construct, pemutaran audio secara audibel, dan semua kombinasi jawaban belum diuji secara manual. Soal disusun untuk pengetahuan umum dan belum divalidasi oleh dosen/ahli materi.
